@@ -1,6 +1,6 @@
 module dp_mux (
 	input clk,rst_n, 
-	input [10:0] error_q, //BUG1
+	input [19:0] error_q, //BUG1
 	output reg [5:0] sel_out,
 	output reg [7:0] seg_out
 
